@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Workplace Survival</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell">
+
+    <section id="intro-screen" class="intro-screen">
+      <div class="intro-card">
+        <div class="desk-props">☕ 📎 🖨️ 📊</div>
+        <h1 class="logo-title"><span class="workplace-word">Workplace</span><br><span>Survival</span></h1>
+        <h2>Welcome to Infinite Growth Solutions.</h2>
+        <p>
+          You are a new employee at a fast-paced financial services company known for aggressive deadlines,
+          endless meetings, office politics, and “mandatory fun” team-building events.
+        </p>
+        <p>
+          To survive, you must recognize the different sources of power employees use in the workplace.
+        </p>
+        <p class="tagline">
+          Every correct answer helps you survive.<br>
+          Every mistake drains you.
+        </p>
+        <p>Can you survive the office?</p>
+        <button id="start-btn" class="primary-btn">Start Game</button>
+      </div>
+    </section>
+
+    <section id="game-screen" class="game-screen hidden">
+      <header class="game-header">
+        <div class="logo-block">
+          <div class="coffee-cup">☕<span>World's<br>Okayest<br>Employee</span></div>
+          <h1 class="game-logo">Workplace<br><span>Survival</span></h1>
+        </div>
+
+        <div class="energy-panel">
+          <span class="bolt">⚡</span>
+          <span id="energy-text" class="energy-text">Energy: 50/100</span>
+          <div class="energy-track" aria-label="Energy bar">
+            <div id="energy-fill" class="energy-fill"></div>
+          </div>
+        </div>
+
+        <div id="round-text" class="round-pill">Round 1 of 6</div>
+      </header>
+
+      <div class="game-layout">
+        <aside class="character-panel">
+          <div class="portrait-card">
+            <div id="avatar" class="avatar"></div>
+            <div class="name-plate">
+              <h2 id="character-name">Character</h2>
+              <p id="character-role">Role</p>
+            </div>
+          </div>
+
+          <div id="fun-fact" class="sticky-note">
+            <strong>Fun Fact:</strong>
+            <span></span>
+          </div>
+        </aside>
+
+        <section class="question-panel">
+          <p id="scenario-text" class="scenario-text"></p>
+          <div class="question-banner">What source of power is being used?</div>
+
+          <div class="answer-grid">
+            <button class="answer-btn" data-answer="Legitimate">
+              <span class="answer-icon">👑</span>
+              <span>Legitimate</span>
+            </button>
+            <button class="answer-btn" data-answer="Reward">
+              <span class="answer-icon">🎟️</span>
+              <span>Reward</span>
+            </button>
+            <button class="answer-btn" data-answer="Coercive">
+              <span class="answer-icon">🔒</span>
+              <span>Coercive</span>
+            </button>
+            <button class="answer-btn" data-answer="Expert">
+              <span class="answer-icon">🧠</span>
+              <span>Expert</span>
+            </button>
+            <button class="answer-btn" data-answer="Referent">
+              <span class="answer-icon">💖</span>
+              <span>Referent</span>
+            </button>
+            <button class="answer-btn" data-answer="Information">
+              <span class="answer-icon">📁</span>
+              <span>Information</span>
+            </button>
+          </div>
+        </section>
+      </div>
+
+      <footer class="office-footer">
+        <div class="mug">☕<span>I survived<br>another meeting</span></div>
+        <div class="company-plaque">
+          <strong>Infinite Growth Solutions</strong>
+          <span>Where your energy is just a resource.</span>
+        </div>
+        <div class="trophy">🏆<span>Participation<br>Award</span></div>
+      </footer>
+    </section>
+
+    <section id="end-screen" class="end-screen hidden">
+      <div class="results-card">
+        <h1 class="logo-title">Results</h1>
+        <h2 id="rating-title"></h2>
+        <p id="rating-message" class="rating-message"></p>
+
+        <div class="score-box">
+          <p id="score-text"></p>
+          <p id="percent-text"></p>
+          <p id="final-energy"></p>
+        </div>
+
+        <h3>Scenario Review</h3>
+        <div id="review-list"></div>
+
+        <button id="restart-btn" class="primary-btn">Restart Game</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
